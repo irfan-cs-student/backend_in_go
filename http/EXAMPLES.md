@@ -11,3 +11,6 @@ go run http/hello_server/main.go
 Open http://localhost:8083/hello
 
 Stop each server with Ctrl+C.
+
+go run http/query_server/main.go
+Open http://localhost:8080/greet?name=Irfan
